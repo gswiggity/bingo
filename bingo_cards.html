@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bingo Cards</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+
+        .card {
+            background: white;
+            border: 3px solid #333;
+            margin: 0 auto 40px auto;
+            max-width: 500px;
+            page-break-inside: avoid;
+        }
+
+        .card-title {
+            text-align: center;
+            font-size: 2em;
+            font-weight: bold;
+            padding: 10px;
+            background: #333;
+            color: white;
+            letter-spacing: 0.3em;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+        }
+
+        .cell {
+            border: 1px solid #333;
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 5px;
+            font-size: 0.9em;
+            word-break: break-word;
+            overflow: hidden;
+        }
+
+        .cell.free {
+            background: #f0f0f0;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .card {
+                margin-bottom: 20px;
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="card-title">BINGO</div>
+        <div class="grid">
+            <div class="cell">Deliverable</div>
+            <div class="cell">Disrupt</div>
+            <div class="cell">Actionable</div>
+            <div class="cell">Drill down</div>
+            <div class="cell">Bandwidth</div>
+            <div class="cell">Pivot</div>
+            <div class="cell">Bleeding edge</div>
+            <div class="cell">Value-add</div>
+            <div class="cell">Touch base</div>
+            <div class="cell">Think outside the box</div>
+            <div class="cell">Core competency</div>
+            <div class="cell">Scalable</div>
+            <div class="cell free">FREE</div>
+            <div class="cell">Unpack</div>
+            <div class="cell">Deep dive</div>
+            <div class="cell">Run it up the flagpole</div>
+            <div class="cell">Ecosystem</div>
+            <div class="cell">Move the needle</div>
+            <div class="cell">Win-win</div>
+            <div class="cell">Stakeholder</div>
+            <div class="cell">Alignment</div>
+            <div class="cell">Leverage</div>
+            <div class="cell">Synergy</div>
+            <div class="cell">Innovation</div>
+            <div class="cell">Low-hanging fruit</div>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-title">BINGO</div>
+        <div class="grid">
+            <div class="cell">Synergy</div>
+            <div class="cell">Touch base</div>
+            <div class="cell">Drill down</div>
+            <div class="cell">Game changer</div>
+            <div class="cell">Scalable</div>
+            <div class="cell">Move the needle</div>
+            <div class="cell">At the end of the day</div>
+            <div class="cell">Think outside the box</div>
+            <div class="cell">Take offline</div>
+            <div class="cell">Run it up the flagpole</div>
+            <div class="cell">Value-add</div>
+            <div class="cell">Ecosystem</div>
+            <div class="cell free">FREE</div>
+            <div class="cell">Innovation</div>
+            <div class="cell">Bandwidth</div>
+            <div class="cell">Pivot</div>
+            <div class="cell">Alignment</div>
+            <div class="cell">Deep dive</div>
+            <div class="cell">Best practice</div>
+            <div class="cell">Bleeding edge</div>
+            <div class="cell">Core competency</div>
+            <div class="cell">Unpack</div>
+            <div class="cell">Low-hanging fruit</div>
+            <div class="cell">Deliverable</div>
+            <div class="cell">Paradigm shift</div>
+        </div>
+    </div>
+</body>
+</html>
